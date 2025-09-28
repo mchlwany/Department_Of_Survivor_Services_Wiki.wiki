@@ -30,7 +30,7 @@ PIC
 
 ### Red
 
-PIC
+![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Vehicle_Images/Audi_RS6_RED.jpg)
 
 ### White
 
