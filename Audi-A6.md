@@ -12,9 +12,9 @@ Rifle, Jerry can, Backpack
 
 ## Variants
 
-### Green
+> ### Green
 
-PIC
+> PIC
 
 ### Black
 
