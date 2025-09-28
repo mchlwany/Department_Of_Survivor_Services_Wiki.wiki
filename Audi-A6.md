@@ -12,31 +12,31 @@ Rifle, Jerry can, Backpack
 
 ## Variants
 
-Green
+### Green
 
 PIC
 
-Black
+### Black
 
 PIC
 
-Chrome
+### Chrome
 
 PIC
 
-Flecktarn
+### Flecktarn
 
 PIC
 
-Red
+### Red
 
 PIC
 
-White
+### White
 
 PIC
 
-Winter
+### Winter
 
 PIC
 
