@@ -1,4 +1,4 @@
-# [Fortune Vehicles] (https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Fortune-Vehicles)
+# [Fortune Vehicles](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Fortune-Vehicles)
 
 Below, you will find information on vehicles from the Fortune car pack
 
