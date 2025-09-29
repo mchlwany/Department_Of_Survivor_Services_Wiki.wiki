@@ -1,7 +1,7 @@
 # Audi RS6
 
 ## Inventory
-400
+1000
 
 ## Attachments
 Rifle, Jerry can, Backpack

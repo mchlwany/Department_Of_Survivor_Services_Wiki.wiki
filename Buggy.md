@@ -1,10 +1,10 @@
 # Buggy
 
 ## Inventory
-400
+1000
 
 ## Attachments
-Rifle, Jerry can, Backpack
+2 Barrels, Jerrycan, Rifle, Backpack
 
 ## Seats
 4
