@@ -1,43 +1,30 @@
-## Inventory
+# Audi RS6
 
+## Inventory
 400
 
 ## Attachments
-
 Rifle, Jerry can, Backpack
 
 ## Seats
-
 4
 
 ## Variants
 
-### Green
-
+### Blue
 PIC
 
 ### Black
-
 PIC
 
-### Chrome
-
+### Green
 PIC
 
-### Flecktarn
-
+### Light Green
 PIC
 
 ### Red
-
-![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Vehicle_Images/Audi_RS6_RED.jpg)
+PIC
 
 ### White
-
 PIC
-
-### Winter
-
-PIC
-
-

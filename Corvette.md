@@ -1,41 +1,30 @@
-## Inventory
+# Corvette
 
+## Inventory
 400
 
 ## Attachments
-
 Rifle, Jerry can, Backpack
 
 ## Seats
-
 4
 
 ## Variants
 
-### Green
-
+### Blue
 PIC
 
 ### Black
-
 PIC
 
-### Chrome
-
+### Green
 PIC
 
-### Flecktarn
-
+### Light Green
 PIC
 
 ### Red
-
 PIC
 
 ### White
-
-PIC
-
-### Winter
-
 PIC
