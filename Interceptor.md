@@ -1,30 +1,14 @@
 # Interceptor
 
 ## Inventory
-400
+1000
 
 ## Attachments
-Rifle, Jerry can, Backpack
+2 barrel jerrycan rifle backpack 4 grenades
 
 ## Seats
-4
+2
 
 ## Variants
 
-### Blue
-PIC
 
-### Black
-PIC
-
-### Green
-PIC
-
-### Light Green
-PIC
-
-### Red
-PIC
-
-### White
-PIC

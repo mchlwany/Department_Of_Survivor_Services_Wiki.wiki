@@ -1,10 +1,10 @@
 # Camper
 
 ## Inventory
-400
+1000
 
 ## Attachments
-Rifle, Jerry can, Backpack
+Jerrycan. Backpack, Rifle, First Aid Pouch, Casette
 
 ## Seats
 4
@@ -14,17 +14,9 @@ Rifle, Jerry can, Backpack
 ### Blue
 PIC
 
-### Black
-PIC
-
 ### Green
-PIC
-
-### Light Green
 PIC
 
 ### Red
 PIC
 
-### White
-PIC

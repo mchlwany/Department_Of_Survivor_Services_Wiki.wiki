@@ -1,7 +1,7 @@
 # Camero
 
 ## Inventory
-400
+1000
 
 ## Attachments
 Rifle, Jerry can, Backpack
@@ -11,20 +11,10 @@ Rifle, Jerry can, Backpack
 
 ## Variants
 
-### Blue
-PIC
-
-### Black
-PIC
-
-### Green
-PIC
-
-### Light Green
-PIC
-
-### Red
-PIC
-
 ### White
-PIC
+### Black
+### Camo
+### Pink
+### Red
+### Yellow
+

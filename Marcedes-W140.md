@@ -1,30 +1,15 @@
 # Marcedes W140
 
 ## Inventory
-400
+1000
 
 ## Attachments
-Rifle, Jerry can, Backpack
+2 Wooden Crate, Rifle, Backpack, Jerrycan
 
 ## Seats
 4
 
 ## Variants
 
-### Blue
-PIC
-
-### Black
-PIC
-
-### Green
-PIC
-
-### Light Green
-PIC
-
 ### Red
-PIC
-
-### White
 PIC
