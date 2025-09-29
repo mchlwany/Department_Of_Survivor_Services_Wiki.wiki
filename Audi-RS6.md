@@ -15,7 +15,7 @@ Rifle, Jerry can, Backpack
 PIC
 
 ### Black
-PIC
+![alt](url)
 
 ### Green
 PIC
