@@ -1,3 +1,4 @@
+![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Vehicle_Images/Audi_RS6_Blk.png?raw=true)
 # Audi RS6
 
 ## Inventory
@@ -15,7 +16,7 @@ Rifle, Jerry can, Backpack
 PIC
 
 ### Black
-![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Vehicle_Images/Audi_RS6_Blk.png?raw=true)
+
 
 ### Green
 PIC
