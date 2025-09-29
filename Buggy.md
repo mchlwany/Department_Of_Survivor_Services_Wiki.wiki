@@ -1,3 +1,4 @@
+![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Vehicle_Images/Buggy.png?raw=true)
 # Buggy
 
 ## Inventory
@@ -12,19 +13,19 @@
 ## Variants
 
 ### Blue
-PIC
+
 
 ### Black
-PIC
+
 
 ### Green
-PIC
+
 
 ### Light Green
-PIC
+
 
 ### Red
-PIC
+
 
 ### White
-PIC
+
