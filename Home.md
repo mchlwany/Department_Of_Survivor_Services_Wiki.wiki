@@ -62,7 +62,7 @@ TRADER MARKET BOT
 
 [Magic 8-Ball](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Magic-8%E2%80%90Ball)
 
-[Discord Features](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Discord-Ingratiation)
+[Discord Features](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Discord-Features)
 
 SUPPORT TICKETS
 
