@@ -64,7 +64,7 @@ TRADER MARKET BOT
 
 [Discord Features](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Discord-Features)
 
-SUPPORT TICKETS
+[Support Tickets](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/Support-Tickets)
 
 
 
