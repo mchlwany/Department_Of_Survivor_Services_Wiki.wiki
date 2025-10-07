@@ -1,13 +1,13 @@
 
 <img width="593" height="436" alt="image" src="https://github.com/user-attachments/assets/2b4d8a31-9104-4646-a549-dcd604e8c3fe" />
 
-# 8-Ball Discord Bot
+# Magic 8-Ball Discord Bot
 
 ## What is this?
 
 This bot is a fun bot used by players who need that **ONE** item. You've been looting for hours and just cannot find it? That's where the 8-Ball can help!
 
-## How to use the 8-Ball?
+## How to use the Magic 8-Ball?
 
 The 8-Ball bot can be accessed in the Department of Survivor Services [Discord](https://discord.com/invite/4enJmAmCFN). 
 * The Magic 8-Ball only works in **SERVERMAP**-general chats
