@@ -7,24 +7,12 @@
 Rifle, Jerry can, Backpack
 
 ## Seats
-4
+2
 
 ## Variants
 
-### Blue
-PIC
-
 ### Black
-PIC
-
-### Green
-PIC
-
-### Light Green
-PIC
-
-### Red
-PIC
-
+### Kamo
+### Rust
 ### White
-PIC
+### Yellow
