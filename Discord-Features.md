@@ -1,5 +1,5 @@
 ![alt](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/blob/main/Wiki_Images/DoSSloadingScreennopve.jpg)
-## What Integrations are on the Department of Survivor Services Discord?
+## What Features are on the Department of Survivor Services Discord?
 * Chat (In/Out of game)
 * Mod Updates (Global)
 * Kill Feed
