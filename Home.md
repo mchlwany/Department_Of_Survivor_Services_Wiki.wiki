@@ -58,7 +58,7 @@ MAPLINK
 
 GARAGES
 
-8-BALL
+[Magic 8-Ball](https://github.com/mchlwany/Department_Of_Survivor_Services_Wiki/wiki/8%E2%80%90Ball)
 
 DISCORD INTEGRATION
 
