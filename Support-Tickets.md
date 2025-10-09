@@ -9,3 +9,8 @@ Support tickets are used for various reasons in the DoSS community. We use ticke
 * Bug Report - Found an issue on the server that needs to be fixed? Use this ticket choice.
 * Vacation Ticket - Need your flag raised while you're unable to play? Use this ticket choice (Flags are only raised for 30 days)
 
+# Open a ticket
+
+* Navigate to the support channel in Discord and select the button for the ticket you wish to open.
+* Fill in the information required in the pop-up window
+
